@@ -38,11 +38,11 @@ services:
       POSTGRES_DB: zabbix
     volumes:
     - zabbix-db:/var/lib/postgresql/data
-  healthcheck:
-    test: ["CMD", "pg_isready", "-U", "zabbix"]
-    interval: 10s
-    retries: 5
-    start_period: 5s
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "zabbix"]
+      interval: 10s
+      retries: 5
+      start_period: 5s
   zabbix-server:
     image: zabbix/zabbix-server-pgsql:ubuntu-6.4-latest # непосредственно бэкенд забикса
     container_name: zabbix-back
