@@ -7,8 +7,8 @@
 * Лаптев Егор
 ---
 
-**lab1: HA Postgres Cluster**: [link](https://github.com/Jubastik/SRE-sandbox/tree/lab-1/lab1)
+**lab1: HA Postgres Cluster**: [link](https://github.com/Jubastik/SRE-sandbox/blob/main/lab1/README.md)
 
-**lab2: Ansible + Caddy**: [link](https://github.com/Jubastik/SRE-sandbox/tree/lab-2/lab2)
+**lab2: Loki + Zabbix + Grafana**: [link](https://github.com/Jubastik/SRE-sandbox/blob/main/lab2/README.md)
 
-**la3: Loki + Zabbix + Grafana**: [link](https://github.com/Jubastik/SRE-sandbox/tree/lab3/lab3)
+**lab3: Ansible + Caddy**: [link](https://github.com/Jubastik/SRE-sandbox/blob/main/lab3/README.md)
